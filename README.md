@@ -1,4 +1,4 @@
-​MANIFIESTO DE LA PERIFERIA
+​MANIFIESTO DE LA PERIFERIA 
 
 Declaración de Principios para la Construcción de Inteligencia Artificial Soberana, Ligera y Descentralizada
 
