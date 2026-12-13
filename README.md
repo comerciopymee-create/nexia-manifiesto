@@ -60,6 +60,7 @@ Mientras en las asambleas y debates públicos la gente empieza a exigir saber qu
 ​Sin humo ni promesas cuantificadas: No ofrecemos salarios, repartos de acciones ni cifras en el aire en esta fase de arranque. Quien entra en esta etapa lo hace de forma voluntaria, movido por el reto técnico y por construir algo que valga la pena.
 ​Compromiso de permanencia: Nuestra palabra es simple y firme: si NeXia logra escalar como una solución de adopción masiva y volverse autosostenible, quienes construyan hoy este equipo técnico permanecerán a nuestro lado y crecerán con el proyecto. Quien se esfuerza hoy cuando no hay nada, mañana comparte los frutos. Bajo una lógica básica, no se premia el esfuerzo, sino el resultado. 
 ​Enfoque total en el producto: Una vez que NeXia comience a generar recursos, la prioridad del equipo técnico y financiero será consolidar su capacidad multimodal y resolutiva hasta llevarla al máximo nivel.
+
 ​V. LLAMADO A LA ACCIÓN
 ​Si te atraen los problemas de eficiencia extrema, la IA local en hardware modesto y los sistemas que devuelven el control al usuario, te invitamos a sumarte por módulos y poner a prueba tu criterio técnico.
 ​Para conversar o coordinar qué pieza te interesa abordar, escribe directamente por WhatsApp al +53 59687515.
