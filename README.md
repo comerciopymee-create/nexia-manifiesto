@@ -1,6 +1,6 @@
 ​MANIFIESTO DE LA PERIFERIA
 
-​Declaración de Principios para la Construcción de Inteligencia Artificial Soberana, Ligera y Descentralizada
+Declaración de Principios para la Construcción de Inteligencia Artificial Soberana, Ligera y Descentralizada
 
 ​I. EL DIAGNÓSTICO: EL COLAPSO DEL MODELO CENTRALIZADO Y PESADO
 ​La Inteligencia Artificial contemporánea ha sido secuestrada por una arquitectura extractiva, hiper-centralizada y dependiente de la nube. Las grandes plataformas han impuesto un modelo insostenible:
